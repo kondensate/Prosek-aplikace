@@ -803,10 +803,31 @@
     "awayTeam": "SK Prosek Praha",
     "venue": "ZŠ Oskara Nedbala České Budějovice, O. Nedbala 882 České Budějovice - České Budějovice 2",
     "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
+    "status": "finished",
+    "homeScore": 3,
+    "awayScore": 2,
+    "sets": [
+      {
+        "home": 18,
+        "away": 25
+      },
+      {
+        "home": 27,
+        "away": 25
+      },
+      {
+        "home": 25,
+        "away": 19
+      },
+      {
+        "home": 17,
+        "away": 25
+      },
+      {
+        "home": 15,
+        "away": 12
+      }
+    ]
   },
   {
     "id": "cvf-958635",
