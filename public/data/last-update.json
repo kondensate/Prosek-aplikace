@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-11-28T21:31:24.342Z",
+  "updatedAt": "2026-11-29T11:28:56.433Z",
   "source": "https://www.cvf.cz/souteze/celostatni-souteze",
   "count": 33,
-  "changes": []
+  "changes": [
+    "cvf-957960: výsledek 2:3"
+  ]
 }
