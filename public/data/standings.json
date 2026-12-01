@@ -7,19 +7,32 @@
     "rows": [
       {
         "pos": 1,
+        "team": "VK Jihostroj České Budějovice",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "2:1",
+        "balls": "0:0",
+        "points": 38,
+        "mine": false
+      },
+      {
+        "pos": 2,
         "team": "VK Dukla Liberec",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "3:2",
         "balls": "0:0",
-        "points": 20,
+        "points": 38,
         "mine": false
       },
       {
-        "pos": 2,
+        "pos": 3,
         "team": "SK Volejbal Kolín",
         "played": 0,
         "w3": 0,
@@ -28,12 +41,12 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 19,
+        "points": 36,
         "mine": false
       },
       {
-        "pos": 3,
-        "team": "VK Jihostroj České Budějovice",
+        "pos": 4,
+        "team": "Green Volley Frýdek-Místek",
         "played": 0,
         "w3": 0,
         "w2": 0,
@@ -41,11 +54,11 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 18,
+        "points": 33,
         "mine": false
       },
       {
-        "pos": 4,
+        "pos": 5,
         "team": "SGLD Brno",
         "played": 0,
         "w3": 0,
@@ -54,20 +67,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 17,
-        "mine": false
-      },
-      {
-        "pos": 5,
-        "team": "VK Trox Příbram",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 16,
+        "points": 32,
         "mine": false
       },
       {
@@ -80,12 +80,12 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 15,
+        "points": 31,
         "mine": true
       },
       {
         "pos": 7,
-        "team": "Green Volley Frýdek-Místek",
+        "team": "VK Trox Příbram",
         "played": 0,
         "w3": 0,
         "w2": 0,
@@ -93,7 +93,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 14,
+        "points": 29,
         "mine": false
       },
       {
@@ -106,24 +106,50 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 13,
+        "points": 27,
         "mine": false
       },
       {
         "pos": 9,
+        "team": "VK Ostrava",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "6:2",
+        "balls": "0:0",
+        "points": 21,
+        "mine": false
+      },
+      {
+        "pos": 10,
+        "team": "Kladno volejbal cz",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "6:3",
+        "balls": "0:0",
+        "points": 21,
+        "mine": false
+      },
+      {
+        "pos": 11,
         "team": "SK Kojetín 2016",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "6:4",
         "balls": "0:0",
-        "points": 12,
+        "points": 21,
         "mine": false
       },
       {
-        "pos": 10,
+        "pos": 12,
         "team": "VSC Zlín",
         "played": 0,
         "w3": 0,
@@ -132,33 +158,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 11,
-        "mine": false
-      },
-      {
-        "pos": 11,
-        "team": "Kladno volejbal cz",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 10,
-        "mine": false
-      },
-      {
-        "pos": 12,
-        "team": "VK Ostrava",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 9,
+        "points": 19,
         "mine": false
       },
       {
@@ -171,38 +171,64 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 8,
+        "points": 18,
         "mine": false
       },
       {
         "pos": 14,
+        "team": "VK Jirkov",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:2",
+        "balls": "0:0",
+        "points": 12,
+        "mine": false
+      },
+      {
+        "pos": 15,
         "team": "Blue Volley Ostrava",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:3",
         "balls": "0:0",
-        "points": 7,
+        "points": 12,
         "mine": false
       },
       {
-        "pos": 15,
+        "pos": 16,
+        "team": "VK Karlovarsko",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:2",
+        "balls": "0:0",
+        "points": 10,
+        "mine": false
+      },
+      {
+        "pos": 17,
         "team": "SK Volejbal Klatovy",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:3",
         "balls": "0:0",
-        "points": 6,
+        "points": 10,
         "mine": false
       },
       {
-        "pos": 16,
-        "team": "VK Jirkov",
+        "pos": 18,
+        "team": "Vlci Nový Jičín",
         "played": 0,
         "w3": 0,
         "w2": 0,
@@ -214,20 +240,7 @@
         "mine": false
       },
       {
-        "pos": 17,
-        "team": "VK Karlovarsko",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 4,
-        "mine": false
-      },
-      {
-        "pos": 18,
+        "pos": 19,
         "team": "SKV Ústí nad Labem",
         "played": 0,
         "w3": 0,
@@ -236,20 +249,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 3,
-        "mine": false
-      },
-      {
-        "pos": 19,
-        "team": "Vlci Nový Jičín",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 2,
+        "points": 4,
         "mine": false
       },
       {
@@ -262,7 +262,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 1,
+        "points": 3,
         "mine": false
       }
     ]
