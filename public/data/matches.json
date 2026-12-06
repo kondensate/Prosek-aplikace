@@ -910,26 +910,31 @@
     "awayTeam": "VK Lvi Praha",
     "venue": "Hala Střední pedagogické školy, Lidická 455 Karlovy Vary - Drahovice",
     "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
-  },
-  {
-    "id": "cvf-958643",
-    "date": "2026-12-06",
-    "time": "17:00",
-    "category": "U20",
-    "competition": "Extraliga chlapci U20",
-    "round": "",
-    "homeTeam": "SK Prosek Praha",
-    "awayTeam": "VK Karlovarsko",
-    "venue": "Hala Střední pedagogické školy, Lidická 455 Karlovy Vary - Drahovice",
-    "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
+    "status": "finished",
+    "homeScore": 3,
+    "awayScore": 2,
+    "sets": [
+      {
+        "home": 16,
+        "away": 25
+      },
+      {
+        "home": 28,
+        "away": 26
+      },
+      {
+        "home": 25,
+        "away": 23
+      },
+      {
+        "home": 20,
+        "away": 25
+      },
+      {
+        "home": 15,
+        "away": 12
+      }
+    ]
   },
   {
     "id": "cvf-960148",
