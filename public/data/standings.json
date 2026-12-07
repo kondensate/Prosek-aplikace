@@ -283,7 +283,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 20,
+        "points": 40,
         "mine": false
       },
       {
@@ -296,63 +296,37 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 19,
+        "points": 36,
         "mine": true
       },
       {
         "pos": 3,
-        "team": "VK Brno",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 18,
-        "mine": false
-      },
-      {
-        "pos": 4,
-        "team": "Blue Volley Ostrava",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 17,
-        "mine": false
-      },
-      {
-        "pos": 5,
-        "team": "VK Jihostroj České Budějovice",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 16,
-        "mine": false
-      },
-      {
-        "pos": 6,
         "team": "VK Karlovarsko",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:2",
         "balls": "0:0",
-        "points": 15,
+        "points": 34,
         "mine": false
       },
       {
-        "pos": 7,
+        "pos": 4,
+        "team": "VK Brno",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:3",
+        "balls": "0:0",
+        "points": 34,
+        "mine": false
+      },
+      {
+        "pos": 5,
         "team": "Spartak Velké Meziříčí",
         "played": 0,
         "w3": 0,
@@ -361,7 +335,33 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 14,
+        "points": 32,
+        "mine": false
+      },
+      {
+        "pos": 6,
+        "team": "VK Jihostroj České Budějovice",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "0:0",
+        "balls": "0:0",
+        "points": 30,
+        "mine": false
+      },
+      {
+        "pos": 7,
+        "team": "Blue Volley Ostrava",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "0:0",
+        "balls": "0:0",
+        "points": 29,
         "mine": false
       },
       {
@@ -374,12 +374,12 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 13,
+        "points": 26,
         "mine": false
       },
       {
         "pos": 9,
-        "team": "VK Trox Příbram",
+        "team": "TJ Slavia Hradec Králové",
         "played": 0,
         "w3": 0,
         "w2": 0,
@@ -387,7 +387,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 12,
+        "points": 25,
         "mine": false
       },
       {
@@ -398,22 +398,22 @@
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:2",
         "balls": "0:0",
-        "points": 11,
+        "points": 21,
         "mine": false
       },
       {
         "pos": 11,
-        "team": "TJ Slavia Hradec Králové",
+        "team": "VK Trox Příbram",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:3",
         "balls": "0:0",
-        "points": 10,
+        "points": 21,
         "mine": false
       },
       {
@@ -426,7 +426,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 9,
+        "points": 20,
         "mine": false
       },
       {
@@ -439,11 +439,24 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 8,
+        "points": 15,
         "mine": false
       },
       {
         "pos": 14,
+        "team": "Kladno volejbal cz",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "0:0",
+        "balls": "0:0",
+        "points": 13,
+        "mine": false
+      },
+      {
+        "pos": 15,
         "team": "SK Volejbal Klatovy",
         "played": 0,
         "w3": 0,
@@ -452,25 +465,38 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 7,
+        "points": 12,
         "mine": false
       },
       {
-        "pos": 15,
+        "pos": 16,
+        "team": "Vlci Nový Jičín",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:2",
+        "balls": "0:0",
+        "points": 10,
+        "mine": false
+      },
+      {
+        "pos": 17,
         "team": "SK Kojetín 2016",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:3",
         "balls": "0:0",
-        "points": 6,
+        "points": 10,
         "mine": false
       },
       {
-        "pos": 16,
-        "team": "Kladno volejbal cz",
+        "pos": 18,
+        "team": "VSC Zlín",
         "played": 0,
         "w3": 0,
         "w2": 0,
@@ -482,20 +508,7 @@
         "mine": false
       },
       {
-        "pos": 17,
-        "team": "Vlci Nový Jičín",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 4,
-        "mine": false
-      },
-      {
-        "pos": 18,
+        "pos": 19,
         "team": "VK Ostrava",
         "played": 0,
         "w3": 0,
@@ -504,20 +517,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 3,
-        "mine": false
-      },
-      {
-        "pos": 19,
-        "team": "VSC Zlín",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 2,
+        "points": 4,
         "mine": false
       },
       {
@@ -530,7 +530,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 1,
+        "points": 3,
         "mine": false
       }
     ]
