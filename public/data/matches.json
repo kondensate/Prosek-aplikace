@@ -984,10 +984,23 @@
     "awayTeam": "SK Prosek Praha",
     "venue": "ZŠ Komenského, Komenského 1 Velké Meziříčí",
     "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
+    "status": "finished",
+    "homeScore": 0,
+    "awayScore": 3,
+    "sets": [
+      {
+        "home": 19,
+        "away": 25
+      },
+      {
+        "home": 15,
+        "away": 25
+      },
+      {
+        "home": 22,
+        "away": 25
+      }
+    ]
   },
   {
     "id": "cvf-960149",
@@ -1000,10 +1013,23 @@
     "awayTeam": "SK Prosek Praha",
     "venue": "ZŠ Komenského, Komenského 1 Velké Meziříčí",
     "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
+    "status": "finished",
+    "homeScore": 3,
+    "awayScore": 0,
+    "sets": [
+      {
+        "home": 25,
+        "away": 21
+      },
+      {
+        "home": 25,
+        "away": 23
+      },
+      {
+        "home": 25,
+        "away": 17
+      }
+    ]
   },
   {
     "id": "cvf-960152",
