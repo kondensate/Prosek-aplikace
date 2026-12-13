@@ -1042,10 +1042,27 @@
     "awayTeam": "Spartak Velké Meziříčí",
     "venue": "ZŠ Komenského, Komenského 1 Velké Meziříčí",
     "address": "",
-    "status": "upcoming",
-    "homeScore": null,
-    "awayScore": null,
-    "sets": []
+    "status": "finished",
+    "homeScore": 1,
+    "awayScore": 3,
+    "sets": [
+      {
+        "home": 20,
+        "away": 25
+      },
+      {
+        "home": 25,
+        "away": 23
+      },
+      {
+        "home": 27,
+        "away": 29
+      },
+      {
+        "home": 23,
+        "away": 25
+      }
+    ]
   },
   {
     "id": "cvf-961278",
