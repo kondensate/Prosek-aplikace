@@ -543,28 +543,28 @@
     "rows": [
       {
         "pos": 1,
-        "team": "TJ Slavia Hradec Králové",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 20,
-        "mine": false
-      },
-      {
-        "pos": 2,
         "team": "Blue Volley Ostrava, z.s.",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:2",
         "balls": "0:0",
-        "points": 19,
+        "points": 39,
+        "mine": false
+      },
+      {
+        "pos": 2,
+        "team": "TJ Slavia Hradec Králové",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:3",
+        "balls": "0:0",
+        "points": 39,
         "mine": false
       },
       {
@@ -577,24 +577,11 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 18,
+        "points": 35,
         "mine": false
       },
       {
         "pos": 4,
-        "team": "VSK Zlín",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 17,
-        "mine": false
-      },
-      {
-        "pos": 5,
         "team": "VK Trox Příbram",
         "played": 0,
         "w3": 0,
@@ -603,7 +590,20 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 16,
+        "points": 34,
+        "mine": false
+      },
+      {
+        "pos": 5,
+        "team": "VSK Zlín",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "0:0",
+        "balls": "0:0",
+        "points": 32,
         "mine": false
       },
       {
@@ -616,7 +616,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 15,
+        "points": 31,
         "mine": false
       },
       {
@@ -629,24 +629,11 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 14,
+        "points": 28,
         "mine": true
       },
       {
         "pos": 8,
-        "team": "SK Kojetín 2016",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 13,
-        "mine": false
-      },
-      {
-        "pos": 9,
         "team": "AERO Odolena Voda",
         "played": 0,
         "w3": 0,
@@ -655,7 +642,20 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 12,
+        "points": 25,
+        "mine": false
+      },
+      {
+        "pos": 9,
+        "team": "SK Kojetín 2016",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "0:0",
+        "balls": "0:0",
+        "points": 24,
         "mine": false
       },
       {
@@ -668,7 +668,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 11,
+        "points": 23,
         "mine": false
       },
       {
@@ -681,24 +681,11 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 10,
+        "points": 20,
         "mine": false
       },
       {
         "pos": 12,
-        "team": "VK Ostrava",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 9,
-        "mine": false
-      },
-      {
-        "pos": 13,
         "team": "TJ Sokol Šlapanice",
         "played": 0,
         "w3": 0,
@@ -707,37 +694,63 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 8,
+        "points": 17,
         "mine": false
       },
       {
-        "pos": 14,
+        "pos": 13,
         "team": "VK Benátky nad Jizerou",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:2",
         "balls": "0:0",
-        "points": 7,
+        "points": 14,
+        "mine": false
+      },
+      {
+        "pos": 14,
+        "team": "VK Ostrava",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:3",
+        "balls": "0:0",
+        "points": 14,
         "mine": false
       },
       {
         "pos": 15,
+        "team": "VK Choceň",
+        "played": 0,
+        "w3": 0,
+        "w2": 0,
+        "l1": 0,
+        "l0": 0,
+        "sets": "4:2",
+        "balls": "0:0",
+        "points": 12,
+        "mine": false
+      },
+      {
+        "pos": 16,
         "team": "SK Volejbal Kolín",
         "played": 0,
         "w3": 0,
         "w2": 0,
         "l1": 0,
         "l0": 0,
-        "sets": "0:0",
+        "sets": "4:3",
         "balls": "0:0",
-        "points": 6,
+        "points": 12,
         "mine": false
       },
       {
-        "pos": 16,
+        "pos": 17,
         "team": "TJ Svitavy",
         "played": 0,
         "w3": 0,
@@ -746,20 +759,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 5,
-        "mine": false
-      },
-      {
-        "pos": 17,
-        "team": "VK Choceň",
-        "played": 0,
-        "w3": 0,
-        "w2": 0,
-        "l1": 0,
-        "l0": 0,
-        "sets": "0:0",
-        "balls": "0:0",
-        "points": 4,
+        "points": 9,
         "mine": false
       },
       {
@@ -772,7 +772,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 3,
+        "points": 6,
         "mine": false
       },
       {
@@ -785,7 +785,7 @@
         "l0": 0,
         "sets": "0:0",
         "balls": "0:0",
-        "points": 2,
+        "points": 4,
         "mine": false
       }
     ]
